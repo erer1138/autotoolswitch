@@ -1,0 +1,6 @@
+{
+  "key.autotoolswitch.toggle": "Toggle Auto Tool Switch",
+  "key.categories.autotoolswitch": "Auto Tool Switch",
+  "msg.autotoolswitch.enabled": "Auto Tool Switch: Enabled",
+  "msg.autotoolswitch.disabled": "Auto Tool Switch: Disabled"
+}
